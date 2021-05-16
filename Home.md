@@ -1,0 +1,1 @@
+Vídjó af virkni: https://youtu.be/c6O0qQtLZww  
